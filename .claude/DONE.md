@@ -4,6 +4,7 @@ Finished actions, newest first (convention: `ultr4rick-changelog` skill).
 
 ## 2026-12-16
 
+- [x] Committed and pushed the maintainer's notebook re-runs — `c0038d9`, [details](commits/2026-12-16-c0038d9.md)
 - [x] README badges modelled on pic0rick (maintainer request) — `462262e`, [details](commits/2026-12-16-462262e.md)
 
 ## 2026-10-18

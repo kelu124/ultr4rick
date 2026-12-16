@@ -6,6 +6,7 @@ Changes made with Claude Code in this repo. Newest first. Each entry links to a 
 
 ## 2026-12-16
 
+- `c0038d9` Example notebooks re-run with library 0.1.14 (maintainer) — [details](commits/2026-12-16-c0038d9.md)
 - `462262e` README badges modelled on pic0rick — [details](commits/2026-12-16-462262e.md)
 
 ## 2026-10-18
