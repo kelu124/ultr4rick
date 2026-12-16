@@ -1,3 +1,18 @@
+[![Hardware license: TAPR OHL 1.0](https://img.shields.io/badge/hardware-TAPR--OHL--1.0-blue.svg)](LICENSES/TAPR-OHL-1.0.txt)
+[![Software license: GPL v3+](https://img.shields.io/badge/software-GPL--3.0--or--later-blue.svg)](LICENSES/GPL-3.0-or-later.txt)
+[![Docs license: CC BY-SA 4.0](https://img.shields.io/badge/docs-CC--BY--SA--4.0-lightgrey.svg)](LICENSES/CC-BY-SA-4.0.txt)
+
+[![Firmware version](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkelu124%2Fultr4rick%2Fmain%2Ffirmware%2Fversion.yaml&query=%24.version&prefix=v&label=firmware&color=blue)](firmware/CHANGELOG.md)
+[![Python library version](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkelu124%2Fultr4rick%2Fmain%2Fpython%2Fultr4rick%2Fversion.yaml&query=%24.version&prefix=v&label=python&color=blue)](python/ultr4rick/version.yaml)
+![GitHub last commit](https://img.shields.io/github/last-commit/kelu124/ultr4rick)
+
+[![Website: un0rick.cc](https://img.shields.io/badge/website-un0rick.cc-green.svg)](https://un0rick.cc)
+[![Documentation](https://img.shields.io/badge/documentation-ultr4rick-green.svg)](docs/README.md)
+[![Email: kelu@un0rick.cc](https://img.shields.io/badge/email-kelu%40un0rick.cc-informational.svg)](mailto:kelu@un0rick.cc)
+[![un0rick.cc Matrix](https://img.shields.io/badge/un0rick.cc-Matrix-black.svg?logo=matrix)](https://matrix.to/#/!dEbJSiragnEvzVBdUa:matrix.org?via=matrix.org)
+[![OSII Matrix](https://img.shields.io/badge/OSII-Matrix-black.svg?logo=matrix)](https://matrix.to/#/#osii-ultrasound:matrix.org)
+[![Buy on Tindie](https://img.shields.io/badge/Tindie-store-17aeb9.svg)](https://www.tindie.com/stores/kelu124/)
+
 # ultr4rick
 
 Ultr4rick is an open ultrasound pulse-echo board, the higher-power successor to
