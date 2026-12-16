@@ -4,6 +4,10 @@ Changes made with Claude Code in this repo. Newest first. Each entry links to a 
 [`commits/`](commits/). The convention is in `.claude/skills/ultr4rick-changelog/SKILL.md`. Open and finished actions are in
 [`TODO.md`](TODO.md) / [`DONE.md`](DONE.md).
 
+## 2026-12-16
+
+- `462262e` README badges modelled on pic0rick — [details](commits/2026-12-16-462262e.md)
+
 ## 2026-10-18
 
 - `6e1fba7` Python SPDX headers, Readme documents the mux helpers and `versions()`; Python 0.1.14, docs 0.1.3 —

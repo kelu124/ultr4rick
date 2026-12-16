@@ -2,6 +2,10 @@
 
 Finished actions, newest first (convention: `ultr4rick-changelog` skill).
 
+## 2026-12-16
+
+- [x] README badges modelled on pic0rick (maintainer request) — `462262e`, [details](commits/2026-12-16-462262e.md)
+
 ## 2026-10-18
 
 - [x] Pushed `spdx-headers-readme`, fast-forward merged it into `main` and deleted it locally and on origin (maintainer request).
